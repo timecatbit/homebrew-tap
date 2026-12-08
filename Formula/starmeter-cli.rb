@@ -1,7 +1,7 @@
 class StarmeterCli < Formula
   desc "Command-line view of AI coding tools' token usage, costs and limits"
   homepage "https://github.com/timecatbit/starmeter"
-  version "6.0.39"
+  version "6.0.48"
   license "MIT"
 
   livecheck do
@@ -10,14 +10,14 @@ class StarmeterCli < Formula
   end
 
   on_macos do
-    url "https://github.com/timecatbit/starmeter/releases/download/v6.0.39/starmeter-6.0.39-macos-cli.tar.gz"
-    sha256 "24285cb7d7bbf806f2e75b29e5c71d119c2ff7f325b9f06515f4733f222ff414"
+    url "https://github.com/timecatbit/starmeter/releases/download/v6.0.48/starmeter-6.0.48-macos-cli.tar.gz"
+    sha256 "736de15883025606ef8385c53815fff0d39739436bd503d110f54fa14c036be0"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/timecatbit/starmeter/releases/download/v6.0.39/starmeter-6.0.39-linux-x64-cli.tar.gz"
-      sha256 "06582ec78474a2294bdd8584f340911d790e315282e0f9d81399fc9ed29ad727"
+      url "https://github.com/timecatbit/starmeter/releases/download/v6.0.48/starmeter-6.0.48-linux-x64-cli.tar.gz"
+      sha256 "631e7a8f91fd1a71f39df606b145450b0f429921f590df9a36af7dc918aae828"
     end
   end
 
