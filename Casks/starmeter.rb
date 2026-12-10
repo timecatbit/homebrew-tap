@@ -1,9 +1,9 @@
 cask "starmeter" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "6.0.57"
-  sha256 arm:   "74a6cf13a05f8434f5d078794e9a2ee20668275db6a9bd112b9da88474d18d3f",
-         intel: "c60159f0962291dcb478354803cfb9d462eb977240e287b99ddad63864ba0464"
+  version "6.0.58"
+  sha256 arm:   "fe1f4673939c86e0cce5d5fc08d1c1d6efa63e057b10f4270f7055e344877c1d",
+         intel: "f529b2866d0853285eaec5d39ec846298c55684af83f17a3f48b1d844f0a6bd9"
 
   url "https://github.com/timecatbit/starmeter/releases/download/v#{version}/starmeter-#{version}-macos-#{arch}.dmg"
   name "Starmeter"
